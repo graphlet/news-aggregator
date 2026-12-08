@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T04:01:30.207Z",
+  "lastUpdated": "2026-12-08T17:48:32.974Z",
   "ai": {
     "developers": [
       {
@@ -80,15 +80,15 @@
         "category": "developers"
       },
       {
-        "title": "Deploying Daybreak Red",
-        "url": "https://openai.com/business/learn/deploying-daybreak-red",
+        "title": "Explore the Codex Security Plugin",
+        "url": "https://openai.com/business/learn/codex-security-plugin-demo",
         "source": "OpenAI Blog",
         "publishedAt": "2026-11-19T00:00:00.000Z",
         "category": "developers"
       },
       {
-        "title": "Explore the Codex Security Plugin",
-        "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+        "title": "Deploying Daybreak Red",
+        "url": "https://openai.com/business/learn/deploying-daybreak-red",
         "source": "OpenAI Blog",
         "publishedAt": "2026-11-19T00:00:00.000Z",
         "category": "developers"
@@ -109,6 +109,41 @@
       }
     ],
     "everyone": [
+      {
+        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "source": "MIT Technology Review",
+        "publishedAt": "2026-12-08T17:00:00.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+        "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+        "source": "The Verge – AI",
+        "publishedAt": "2026-12-08T17:00:00.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+        "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+        "source": "The Verge – AI",
+        "publishedAt": "2026-12-08T16:00:00.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "The Verge’s 2026 in review",
+        "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+        "source": "The Verge – AI",
+        "publishedAt": "2026-12-08T13:35:49.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "New York Times sues SpaceX over Grok copyright infringement",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+        "source": "The Verge – AI",
+        "publishedAt": "2026-12-08T11:35:34.000Z",
+        "category": "everyone"
+      },
       {
         "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
         "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
@@ -159,34 +194,6 @@
         "category": "everyone"
       },
       {
-        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-        "source": "The Verge – AI",
-        "publishedAt": "2026-12-05T15:00:00.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-        "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-        "source": "The Verge – AI",
-        "publishedAt": "2026-12-04T18:45:03.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "DoorDash systems were hacked using ‘automated AI tools’",
-        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-        "source": "The Verge – AI",
-        "publishedAt": "2026-12-04T13:57:34.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-        "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-        "source": "The Verge – AI",
-        "publishedAt": "2026-12-04T12:00:00.000Z",
-        "category": "everyone"
-      },
-      {
         "title": "Rethinking governance for AI at scale",
         "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
         "source": "MIT Technology Review",
@@ -206,16 +213,30 @@
         "source": "Google AI Blog",
         "publishedAt": "2026-12-03T14:00:00.000Z",
         "category": "everyone"
-      },
-      {
-        "title": "Bringing dots to more people in ChatGPT",
-        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-12-02T00:00:00.000Z",
-        "category": "everyone"
       }
     ],
     "advancements": [
+      {
+        "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+        "source": "Google AI Blog",
+        "publishedAt": "2026-12-08T17:00:00.000Z",
+        "category": "advancements"
+      },
+      {
+        "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+        "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+        "source": "Google AI Blog",
+        "publishedAt": "2026-12-08T17:00:00.000Z",
+        "category": "advancements"
+      },
+      {
+        "title": "Millennium expands access to OpenAI models and expertise",
+        "url": "https://openai.com/index/millennium-expands-openai-access",
+        "source": "OpenAI Blog",
+        "publishedAt": "2026-12-08T05:00:00.000Z",
+        "category": "advancements"
+      },
       {
         "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
@@ -299,366 +320,345 @@
         "source": "OpenAI Blog",
         "publishedAt": "2026-12-01T16:30:00.000Z",
         "category": "advancements"
-      },
-      {
-        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-        "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-        "source": "MIT Technology Review",
-        "publishedAt": "2026-12-01T10:25:16.000Z",
-        "category": "advancements"
-      },
-      {
-        "title": "People must remain in control of the future",
-        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-11-30T00:00:00.000Z",
-        "category": "advancements"
-      },
-      {
-        "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-11-30T00:00:00.000Z",
-        "category": "advancements"
       }
     ]
   },
   "finance": {
     "markets": [
       {
-        "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-        "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-08T03:39:10.000Z",
+        "title": "World on borrowed time with AI safety, Microsoft warns",
+        "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publishedAt": "2026-12-08T17:47:05.000Z",
         "category": "markets"
       },
       {
-        "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+        "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
         "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
         "source": "CNBC",
-        "publishedAt": "2026-12-08T03:36:16.000Z",
+        "publishedAt": "2026-12-08T17:44:01.000Z",
         "category": "markets"
       },
       {
-        "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
-        "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+        "title": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
+        "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
         "source": "CNBC",
-        "publishedAt": "2026-12-08T03:33:40.000Z",
+        "publishedAt": "2026-12-08T17:43:40.000Z",
         "category": "markets"
       },
       {
-        "title": "Australia charges man over alleged China foreign interference",
-        "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-08T03:23:27.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "US Stock Market Live Updates: US stock futures edge lower as Wall Street extends losing streak; Tesla and Nvidia tumble",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-tesla-nvidia-ai-stocks-earnings-treasury-yield-news-8th-december-2026/liveblog/136546832.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2026-12-08T03:21:15.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Positive Breakout: These 5 stocks close above their 200 DMA",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-5-stocks-close-above-their-200-dma/slideshow/136546643.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2026-12-08T03:10:34.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "U.S. State Department payment system hacked, shut down: NBC",
-        "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-08T02:33:29.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Adani Enterprises' Rs 1,000 crore NCD issue opens tomorrow, offers up to 9.25% yield",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-enterprises-rs-1000-crore-ncd-issue-opens-tomorrow-offers-up-to-9-25-yield/articleshow/136545704.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2026-12-08T02:10:46.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Wall Street extends the trading day, faces test of overnight liquidity",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-extends-the-trading-day-faces-test-of-overnight-liquidity/articleshow/136545707.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2026-12-08T02:09:48.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
-        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms/articleshow/136545694.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2026-12-08T02:08:53.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Moment French billionaire is slapped in the face as he arrives at court",
-        "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+        "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+        "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "publishedAt": "2026-12-08T02:05:35.000Z",
+        "publishedAt": "2026-12-08T17:25:56.000Z",
         "category": "markets"
       },
       {
-        "title": "Gold holds steady as investors await Fed decision",
-        "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-investors-await-fed-decision/articleshow/136545638.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2026-12-08T02:04:30.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
-        "url": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
+        "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+        "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
         "source": "CNBC",
-        "publishedAt": "2026-12-08T01:46:07.000Z",
+        "publishedAt": "2026-12-08T17:20:05.000Z",
         "category": "markets"
       },
       {
-        "title": "Stock Market Live Updates | Opening Bell: Sensex drops 100 pts, Nifty below 25,900; BEL, Tech Mahindra fall up to 3%",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-lg-electronics-tips-share-price-08-december-2026/liveblog/136545521.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2026-12-08T01:35:52.000Z",
+        "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+        "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-08T17:13:26.000Z",
         "category": "markets"
       },
       {
-        "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "publishedAt": "2026-12-08T01:09:29.000Z",
+        "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
+        "url": "https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-08T17:01:00.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+        "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-08T16:58:06.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Amazon testing four-legged delivery robots in Austin",
+        "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-08T16:56:42.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+        "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-08T16:55:04.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Jim Cramer's advice on AMD shares — plus, J&J offers upbeat targets at investor day",
+        "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-advice-on-amd-plus-jjs-upbeat-targets-at-investor-day.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-08T16:54:37.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "‘Apologize, apologize’ — a fiery Cramer on Jensen Huang’s misstep with senators",
+        "url": "https://www.cnbc.com/2026/12/08/apologize-apologize-cramer-on-jensen-huangs-misstep-with-senators.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-08T16:53:04.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+        "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-08T16:48:19.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+        "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-08T16:27:27.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Peterson: Why this could be the last boring Fed meeting",
+        "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-08T16:05:05.000Z",
         "category": "markets"
       }
     ],
     "crypto": [
       {
-        "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
-        "url": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
+        "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-08T17:07:13.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+        "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "2026-12-08T03:22:43.000Z",
+        "publishedAt": "2026-12-08T17:01:59.000Z",
         "category": "crypto"
       },
       {
-        "title": "Amid fears of new-age tech, Bitcoin recovers from 3-year low",
-        "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/amid-fears-of-new-age-tech-bitcoin-recovers-from-3-year-low/articleshow/136546192.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2026-12-08T02:48:37.000Z",
+        "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
+        "url": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-08T16:30:22.000Z",
         "category": "crypto"
       },
       {
-        "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-        "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+        "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+        "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2026-12-08T16:18:59.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
+        "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-08T15:52:56.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+        "url": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2026-12-08T15:43:28.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
+        "url": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-08T15:30:25.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+        "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2026-12-08T15:29:27.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
+        "url": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-08T14:21:33.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
+        "url": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2026-12-08T14:20:01.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2026-12-08T14:18:07.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
+        "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-08T13:56:53.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Zcash poll sees near-unanimous support for quantum security measures",
+        "url": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2026-12-08T13:43:40.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+        "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
         "source": "CNBC",
-        "publishedAt": "2026-12-08T02:14:58.000Z",
+        "publishedAt": "2026-12-08T13:35:52.000Z",
         "category": "crypto"
       },
       {
-        "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-        "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-08T01:27:08.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
-        "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+        "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "2026-12-08T00:57:41.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
-        "url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-07T23:21:40.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
-        "url": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-07T22:19:46.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Bitcoin treasury firms split on strategy amid market downturn",
-        "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "2026-12-07T22:18:21.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
-        "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "2026-12-07T22:05:31.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-        "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "2026-12-07T21:21:48.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Kalshi asks Supreme Court to hold off on sports betting case",
-        "url": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "2026-12-07T20:21:25.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-        "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "2026-12-07T19:56:18.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Bitcoin volatility surpasses FTX collapse turmoil",
-        "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-07T19:53:26.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
-        "url": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-07T19:09:10.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
-        "url": "https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-07T18:54:56.000Z",
+        "publishedAt": "2026-12-08T13:30:00.000Z",
         "category": "crypto"
       }
     ]
   },
   "trends": [
     {
-      "title": "Australia’s central bank holds rates, policy to stay restrictive",
-      "url": "https://www.investing.com/news/economy-news/australias-central-bank-holds-rates-policy-to-stay-restrictive-5072413",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-08T03:48:35.000Z"
-    },
-    {
-      "title": "Japan 30-Year Bond Sale Sees Firmer Demand Than 12-Month Average",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-30-year-bond-sale-sees-firmer-demand-than-12-month-average-mxe5josa",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-08T03:41:09.000Z"
-    },
-    {
-      "title": "RBA keeps rates steady as expected, sees inflation remaining sticky",
-      "url": "https://www.investing.com/news/economy-news/rba-keeps-rates-steady-as-expected-sees-inflation-remaining-sticky-5072412",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-08T03:41:08.000Z"
-    },
-    {
-      "title": "China Copper Imports Jumped in November as Arbitrage Window Open",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-copper-imports-jumped-in-november-as-arbitrage-window-open",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-08T03:38:15.000Z"
-    },
-    {
-      "title": "China’s trade surplus hits record $1.16 trillion as exports stay strong",
-      "url": "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-08T03:18:36.000Z"
-    },
-    {
-      "title": "China’s exports jump by a third despite pushback from EU and US",
-      "url": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
+      "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
+      "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "publishedAt": "2026-12-08T03:14:05.000Z"
+      "publishedAt": "2026-12-08T17:36:02.000Z"
     },
     {
-      "title": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
-      "url": "https://www.investing.com/news/economy-news/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat-5071996",
+      "title": "Why the risks for a government shutdown this week are rising in Washington",
+      "url": "https://www.marketwatch.com/story/why-the-risks-for-a-government-shutdown-this-week-are-rising-in-washington-ba7a7864?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-08T17:30:00.000Z"
+    },
+    {
+      "title": "Charter’s stock is leading S&P 500 gainers, and Comcast’s isn’t far behind. Here’s why.",
+      "url": "https://www.marketwatch.com/story/charters-stock-is-leading-s-p-500-gainers-and-comcasts-isnt-far-behind-heres-why-0fd40629?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-08T17:19:00.000Z"
+    },
+    {
+      "title": "S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting",
+      "url": "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098",
       "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-08T02:54:20.000Z"
+      "publishedAt": "2026-12-08T17:18:38.000Z"
     },
     {
-      "title": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-08T02:52:08.000Z"
-    },
-    {
-      "title": "Trump says Kennedy Center with neoclassical columns just one concept under consideration",
-      "url": "https://www.investing.com/news/economy-news/trump-says-kennedy-center-with-neoclassical-columns-just-one-concept-under-consideration-5072357",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-08T02:42:38.000Z"
-    },
-    {
-      "title": "Albemarle Takes $2.6 Billion Hit After Australia Plant Shutdown",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/albemarle-takes-2-6-billion-hit-after-australia-plant-shutdown",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-08T02:42:34.000Z"
-    },
-    {
-      "title": "India Stock Rally Fuels Record Leveraged Bets by Retail Traders",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/india-stock-rally-fuels-record-leveraged-bets-by-retail-traders",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-08T02:31:00.000Z"
-    },
-    {
-      "title": "Japan Investors Buy Most German Sovereign Bonds in 20 Months",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-investors-buy-most-german-sovereign-bonds-in-20-months",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-08T02:16:27.000Z"
-    },
-    {
-      "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-08T02:08:51.000Z"
-    },
-    {
-      "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
-      "url": "https://www.investing.com/news/economy-news/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-in-congress-memo-says-5072313",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-08T02:06:24.000Z"
-    },
-    {
-      "title": "Trump threatens to cut military aid to Ukraine",
-      "url": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
+      "title": "US says Super Micro executive conspired with Megaspeed to smuggle Nvidia chips",
+      "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "publishedAt": "2026-12-08T02:06:05.000Z"
+      "publishedAt": "2026-12-08T17:15:41.000Z"
     },
     {
-      "title": "Nvidia legal chief distances himself from customer vetting over chip smuggling links",
-      "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2026-12-08T01:50:45.000Z"
-    },
-    {
-      "title": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
-      "url": "https://www.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-5072303",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-08T01:48:21.000Z"
-    },
-    {
-      "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
-      "url": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-08T01:18:27.000Z"
-    },
-    {
-      "title": "Japan’s Q3 GDP contraction widens on weak exports, inventories",
-      "url": "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-08T01:12:34.000Z"
-    },
-    {
-      "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
+      "title": "US dollar holds near 21-month high as markets await Fed decision",
       "url": "https://www.investing.com/news/economy-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms-5072261",
       "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-08T01:06:24.000Z"
+      "publishedAt": "2026-12-08T17:12:22.000Z"
+    },
+    {
+      "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+      "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-08T17:11:00.000Z"
+    },
+    {
+      "title": "Germany elects first far-right state premier since second world war",
+      "url": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "publishedAt": "2026-12-08T17:00:11.000Z"
+    },
+    {
+      "title": "Bessent says Iran’s economy is collapsing as more sanctions target oil transport",
+      "url": "https://www.investing.com/news/economy-news/us-issues-fresh-iran-sanctions-5073919",
+      "source": "Investing.com – Economy",
+      "publishedAt": "2026-12-08T16:55:35.000Z"
+    },
+    {
+      "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
+      "url": "https://www.investing.com/news/economy-news/global-debt-hits-record-372-trillion-as-ai-sovereigns-compete-for-cash-5074182",
+      "source": "Investing.com – Economy",
+      "publishedAt": "2026-12-08T16:54:39.000Z"
+    },
+    {
+      "title": "Refiners Push Back on E15 as Legislation Hits Pivotal Moment",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/refiners-push-back-on-e15-as-legislation-hits-pivotal-moment",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-08T16:53:48.000Z"
+    },
+    {
+      "title": "Exclusive-US halts contributions to Ebola hazard bonuses, calls on DRC to do more",
+      "url": "https://www.investing.com/news/economy-news/exclusiveus-halts-contributions-to-ebola-hazard-bonuses-calls-on-drc-to-do-more-5074280",
+      "source": "Investing.com – Economy",
+      "publishedAt": "2026-12-08T16:49:16.000Z"
+    },
+    {
+      "title": "Consumer Demand Drives Strong Cargo Volumes into the Holidays",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/consumer-demand-drives-cargo-volumes-into-holidays-video",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-08T16:48:53.000Z"
+    },
+    {
+      "title": "Forecast Errors Throw European Power Markets Into Turmoil",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/forecast-errors-throw-european-power-markets-into-turmoil",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-08T16:46:07.000Z"
+    },
+    {
+      "title": "Bessent Warns Iran of 'Devastating Response' If Tehran Attacks",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-threatens-devastating-response-if-iran-attacks-video-mxexgaz4",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-08T16:42:15.000Z"
+    },
+    {
+      "title": "Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/canadian-dollar-set-for-longest-quarterly-loss-streak-since-1992",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-08T16:28:05.000Z"
+    },
+    {
+      "title": "Nvidia’s Top Lawyer Contradicts Jensen Huang Testimony on Capitol Hill",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-surveillance-12-8-2026-video",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-08T16:25:55.000Z"
+    },
+    {
+      "title": "AI Agents Nearing Super-Forecaster Accuracy, Says Mauboussin",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/ai-agents-near-superforecaster-accuracy-says-mauboussin-video",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-08T16:20:48.000Z"
+    },
+    {
+      "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+      "url": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-08T16:18:00.000Z"
+    },
+    {
+      "title": "AT&T Slips on Q4 Subscriber Numbers; Toll Brothers Falls on Home Demand | Stock Movers",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/at-t-slips-on-q4-subscriber-numbers-toll-brothers-falls-video",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-08T16:10:45.000Z"
     }
   ]
 }
