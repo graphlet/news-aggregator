@@ -1,114 +1,198 @@
 {
-  "lastUpdated": "2026-12-14T09:27:14.998Z",
+  "lastUpdated": "2026-12-15T09:39:21.626Z",
   "ai": {
     "developers": [
       {
-        "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-        "source": "The Verge – AI",
-        "publishedAt": "2026-12-10T21:59:56.000Z",
+        "title": "Distilling 45k AI-detector scans to a 294MB CPU ONNX model (and an INT8 bug)",
+        "url": "https://sloptotal.com/research/distilling-45k-ai-detector-scans-cpu-onnx-2026/",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T09:23:15.000Z",
         "category": "developers"
       },
       {
-        "title": "Try your Google AI Ultra plan in eligible coding agents",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-        "source": "Google AI Blog",
-        "publishedAt": "2026-12-09T22:30:00.000Z",
+        "title": "AI systems tasked with cyber-attacks can be distracted with video games",
+        "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T09:10:34.000Z",
         "category": "developers"
       },
       {
-        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-12-08T08:00:00.000Z",
+        "title": "Burnham plans to embed AI across UK public services and economy",
+        "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T09:06:41.000Z",
         "category": "developers"
       },
       {
-        "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-        "source": "Google AI Blog",
-        "publishedAt": "2026-12-07T18:00:00.000Z",
+        "title": "Ask HN: I'm tired of hearing about what AI will do. What have you done with it?",
+        "url": "https://news.ycombinator.com/item?id=50902355",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T08:34:17.000Z",
         "category": "developers"
       },
       {
-        "title": "Sierra completes 3 months of work in 2 days with Codex",
-        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-12-04T00:00:00.000Z",
+        "title": "San Francisco's Sutro Baths Recreated in Blender by GPT 6.3 Astra",
+        "url": "https://twitter.com/sharifshameem/status/2131470229683548483",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T08:30:07.000Z",
         "category": "developers"
       },
       {
-        "title": "Introducing mid-conversation instructions in the Gemini API",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-        "source": "Google AI Blog",
-        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "title": "Cloudflare Signs $8.6B Computing Deal with Top AI Lab",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T08:14:37.000Z",
         "category": "developers"
       },
       {
-        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-        "url": "https://openai.com/business/customer-stories/intuit",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-12-03T14:00:00.000Z",
+        "title": "Welcome to Interstate 2.0: Driverless Trucking – Kodiak AI",
+        "url": "https://kodiak.ai/news/interstate-2-0-driverless-trucking",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T08:08:46.000Z",
         "category": "developers"
       },
       {
-        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-12-02T01:05:00.000Z",
+        "title": "I built an MCP server for mitmproxy to let AI agents inspect HTTP traffic",
+        "url": "https://github.com/lups2000/mitmproxy-MCP",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T07:59:17.000Z",
         "category": "developers"
       },
       {
-        "title": "How agents are reshaping software engineering",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-        "source": "Google AI Blog",
-        "publishedAt": "2026-11-30T17:00:00.000Z",
+        "title": "2026 16-AI Virtual Card Billing Matrix and Offline Stripe Decline CLI (MIT)",
+        "url": "https://github.com/subrail-ai/ai-subscription-card-matrix",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T07:54:16.000Z",
         "category": "developers"
       },
       {
-        "title": "We're rolling out a new model training control for Search Services History.",
-        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-        "source": "Google AI Blog",
-        "publishedAt": "2026-11-30T15:00:00.000Z",
+        "title": "Thoughts on the viability of encrypted security scanning for AI agents?",
+        "url": "https://beta.skytalelabs.com/",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T07:45:18.000Z",
         "category": "developers"
       },
       {
-        "title": "Netomi unlocks the agentic web for the enterprise",
-        "url": "https://openai.com/business/customer-stories/netomi-2026",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-11-30T08:00:00.000Z",
+        "title": "Global illumination demo in the browser. Built with GPT-6.3 Astra",
+        "url": "https://twitter.com/Dimillian/status/2131676819099361417",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T06:26:48.000Z",
         "category": "developers"
       },
       {
-        "title": "Clay helps sales teams win with Codex and ChatGPT",
-        "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+        "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T06:22:19.000Z",
         "category": "developers"
       },
       {
-        "title": "How iFood scales coding agents across 15,000 repositories",
-        "url": "https://openai.com/business/customer-stories/ifood",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "title": "Go Contributions in the LLM Era",
+        "url": "https://go.dev/blog/llm-era",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T06:18:45.000Z",
         "category": "developers"
       },
       {
-        "title": "Introducing Tool Retrieval in the Gemini API",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-        "source": "Google AI Blog",
-        "publishedAt": "2026-11-19T18:00:00.000Z",
+        "title": "How difficult is it to make AI video gen more realistic for frontier models?",
+        "url": "https://news.ycombinator.com/item?id=50901528",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T06:13:26.000Z",
         "category": "developers"
       },
       {
-        "title": "Explore the Codex Security Plugin",
-        "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-11-19T00:00:00.000Z",
+        "title": "Clef 2: our most accurate decision model, now on Workers AI",
+        "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T06:02:15.000Z",
         "category": "developers"
       }
     ],
     "everyone": [
+      {
+        "title": "AI taught robots to think. Now they need to learn to move.",
+        "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+        "source": "MIT Technology Review",
+        "publishedAt": "2026-12-15T08:24:23.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T08:13:08.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "Korea launches free AI agents nationwide",
+        "url": "https://www.koreajoongangdaily.com/business/korea-launches-free-ai-agents-nationwide/13023255",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T07:52:13.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "Ask HN: What are your thoughts on paid vs. free trial for consumer AI product?",
+        "url": "https://news.ycombinator.com/item?id=50901504",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T06:07:59.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+        "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T03:30:32.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "Apple’s iOS 27.3 update expands Siri AI",
+        "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+        "source": "The Verge – AI",
+        "publishedAt": "2026-12-14T18:32:19.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "Apple is delaying Siri Recap and Live Rewind",
+        "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+        "source": "The Verge – AI",
+        "publishedAt": "2026-12-14T18:16:12.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "The AI clone economy",
+        "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+        "source": "MIT Technology Review",
+        "publishedAt": "2026-12-14T18:07:49.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+        "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+        "source": "The Verge – AI",
+        "publishedAt": "2026-12-14T17:37:01.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+        "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+        "source": "The Verge – AI",
+        "publishedAt": "2026-12-14T15:27:04.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "Stack Overflow’s boss insists it isn’t dying",
+        "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+        "source": "The Verge – AI",
+        "publishedAt": "2026-12-14T15:00:00.000Z",
+        "category": "everyone"
+      },
+      {
+        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+        "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+        "source": "MIT Technology Review",
+        "publishedAt": "2026-12-14T10:00:00.000Z",
+        "category": "everyone"
+      },
       {
         "title": "OpenAI’s new water and power numbers are missing the big picture",
         "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
@@ -124,98 +208,63 @@
         "category": "everyone"
       },
       {
-        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-        "source": "The Verge – AI",
-        "publishedAt": "2026-12-11T23:13:05.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-        "source": "The Verge – AI",
-        "publishedAt": "2026-12-11T19:00:00.000Z",
-        "category": "everyone"
-      },
-      {
         "title": "Why dim software factories are the way forward",
         "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
         "source": "MIT Technology Review",
         "publishedAt": "2026-12-11T18:23:07.000Z",
         "category": "everyone"
-      },
-      {
-        "title": "The minimalist phones are starting to figure it out",
-        "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-        "source": "The Verge – AI",
-        "publishedAt": "2026-12-11T15:00:00.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "Meta’s Muse Charm is a little too cute",
-        "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-        "source": "The Verge – AI",
-        "publishedAt": "2026-12-11T13:00:00.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-        "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-        "source": "The Verge – AI",
-        "publishedAt": "2026-12-11T13:00:00.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "After outcry, Chamberlain decides it doesn’t own your data",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-        "source": "The Verge – AI",
-        "publishedAt": "2026-12-11T09:07:13.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "New updates to SynthID Detector",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-        "source": "Google AI Blog",
-        "publishedAt": "2026-12-10T17:00:00.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-        "source": "MIT Technology Review",
-        "publishedAt": "2026-12-09T14:54:05.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "Fraud prevention as a catalyst for growth",
-        "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-        "source": "MIT Technology Review",
-        "publishedAt": "2026-12-09T14:22:13.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-        "source": "MIT Technology Review",
-        "publishedAt": "2026-12-08T17:00:00.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-        "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-        "source": "MIT Technology Review",
-        "publishedAt": "2026-12-07T18:28:21.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-        "source": "MIT Technology Review",
-        "publishedAt": "2026-12-07T11:21:08.000Z",
-        "category": "everyone"
       }
     ],
     "advancements": [
+      {
+        "title": "Minutes Transcript: Anthropic CEO Dario Amodei on the Promises and Perils of AI",
+        "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T06:33:50.000Z",
+        "category": "advancements"
+      },
+      {
+        "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
+        "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+        "source": "Hacker News – AI",
+        "publishedAt": "2026-12-15T06:32:48.000Z",
+        "category": "advancements"
+      },
+      {
+        "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "url": "https://openai.com/index/norad-tracks-santa-2026",
+        "source": "OpenAI Blog",
+        "publishedAt": "2026-12-14T20:00:00.000Z",
+        "category": "advancements"
+      },
+      {
+        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "source": "The Verge – AI",
+        "publishedAt": "2026-12-14T19:00:00.000Z",
+        "category": "advancements"
+      },
+      {
+        "title": "Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive",
+        "source": "OpenAI Blog",
+        "publishedAt": "2026-12-14T18:00:00.000Z",
+        "category": "advancements"
+      },
+      {
+        "title": "Is insurance the answer?",
+        "url": "https://openai.com/index/is-insurance-the-answer",
+        "source": "OpenAI Blog",
+        "publishedAt": "2026-12-14T18:00:00.000Z",
+        "category": "advancements"
+      },
+      {
+        "title": "Preserving human understanding in the age of superintelligence",
+        "url": "https://openai.com/index/preserving-human-understanding",
+        "source": "OpenAI Blog",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "category": "advancements"
+      },
       {
         "title": "Researchers derailed AI cyberattacks with video games",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
@@ -271,394 +320,345 @@
         "source": "OpenAI Blog",
         "publishedAt": "2026-12-10T14:00:00.000Z",
         "category": "advancements"
-      },
-      {
-        "title": "Additional privacy information for Australian users",
-        "url": "https://openai.com/policies/au-privacy-information",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-12-10T12:00:00.000Z",
-        "category": "advancements"
-      },
-      {
-        "title": "Reconstructing molecular structures with AI",
-        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-12-10T08:00:00.000Z",
-        "category": "advancements"
-      },
-      {
-        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-12-09T18:00:00.000Z",
-        "category": "advancements"
-      },
-      {
-        "title": "We’re co-designing an AI research assistant for policymakers.",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-        "source": "Google AI Blog",
-        "publishedAt": "2026-12-09T17:00:00.000Z",
-        "category": "advancements"
-      },
-      {
-        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-12-09T16:00:00.000Z",
-        "category": "advancements"
-      },
-      {
-        "title": "How much water and electricity does AI use?",
-        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-12-09T09:00:00.000Z",
-        "category": "advancements"
-      },
-      {
-        "title": "Scaling a coordinated response to critical vulnerabilities",
-        "url": "https://openai.com/index/vulnerability-response-with-ai",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-12-08T18:00:00.000Z",
-        "category": "advancements"
       }
     ]
   },
   "finance": {
     "markets": [
       {
-        "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
-        "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-14T09:17:30.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-        "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-14T09:17:13.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
-        "url": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-14T09:14:58.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-        "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-14T08:57:27.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-        "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+        "title": "Car finance compensation delay fears after key scheme is abandoned",
+        "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "publishedAt": "2026-12-14T08:45:52.000Z",
+        "publishedAt": "2026-12-15T09:37:23.000Z",
         "category": "markets"
       },
       {
-        "title": "Rupee steady; Goldman sees appeal as hedge against global growth worries",
-        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2026-12-14T08:27:31.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "India bonds tread water as market awaits CPI data",
-        "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-as-market-awaits-cpi-data/articleshow/136720944.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2026-12-14T08:26:46.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Sebi to drop additional disclosure rules for foreign investors next week: Report",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2026-12-14T08:22:40.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Stock futures rise following a losing week for traders: Live updates",
-        "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+        "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+        "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
         "source": "CNBC",
-        "publishedAt": "2026-12-14T08:20:19.000Z",
+        "publishedAt": "2026-12-15T09:36:02.000Z",
         "category": "markets"
       },
       {
-        "title": "Microsoft president warns lack of public trust could hold back AI innovation",
-        "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+        "title": "UK electric vehicle sales target to be cut by government",
+        "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publishedAt": "2026-12-15T09:31:02.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
         "source": "CNBC",
-        "publishedAt": "2026-12-14T07:36:31.000Z",
+        "publishedAt": "2026-12-15T09:10:31.000Z",
         "category": "markets"
       },
       {
-        "title": "Sagar Defence likely to launch nearly Rs 3,400 crore IPO next week",
-        "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-likely-to-launch-nearly-rs-3400-crore-ipo-next-week/articleshow/136719168.cms",
+        "title": "Pernod Ricard India likely to file papers for $1 billion IPO in December",
+        "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms",
         "source": "Economic Times – Markets",
-        "publishedAt": "2026-12-14T07:34:38.000Z",
+        "publishedAt": "2026-12-15T08:59:37.000Z",
         "category": "markets"
       },
       {
-        "title": "Alphabet vs Meta: Which AI stock is a better buy for 2027?",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-vs-meta-which-ai-stock-is-a-better-buy-for-2027/slideshow/136718697.cms",
+        "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+        "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-15T08:58:13.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+        "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publishedAt": "2026-12-15T08:44:20.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+        "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-15T08:33:48.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Stock futures are higher as investors await wholesale inflation report: Live updates",
+        "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-15T08:27:42.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "10 fastest wealth creating smallcap multibagger stocks that delivered up to 99% return CAGR in 5 years. Do you own any?",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/10-fastest-wealth-creating-smallcap-multibagger-stocks-that-delivered-up-to-99-return-cagr-in-5-years-do-you-own-any/slideshow/136751540.cms",
         "source": "Economic Times – Markets",
-        "publishedAt": "2026-12-14T07:01:02.000Z",
+        "publishedAt": "2026-12-15T07:48:18.000Z",
         "category": "markets"
       },
       {
-        "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-        "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+        "title": "Treasury yields steady as traders brace for wholesale inflation data",
+        "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
         "source": "CNBC",
-        "publishedAt": "2026-12-14T06:49:05.000Z",
+        "publishedAt": "2026-12-15T07:26:04.000Z",
         "category": "markets"
       },
       {
-        "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-        "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-14T06:41:02.000Z",
+        "title": "India-US trade deal winners? 6 sectors, 50 listed companies that could become big beneficiaries",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-winners-6-sectors-50-listed-companies-that-could-become-big-beneficiaries/slideshow/136749276.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2026-12-15T06:34:01.000Z",
         "category": "markets"
       },
       {
-        "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
-        "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-14T06:27:40.000Z",
+        "title": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2026-12-15T06:19:22.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any?",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-bel-among-motilal-oswals-top-10-least-attractive-stocks-do-you-own-any/slideshow/136748517.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2026-12-15T06:08:21.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Nifty 50 beaters! These 5 large-cap stocks have stayed ahead across 1, 3 and 6 months. Are they in your portfolio?",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-50-beaters-these-5-large-cap-stocks-have-stayed-ahead-across-1-3-and-6-months-are-they-in-your-portfolio/slideshow/136748248.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2026-12-15T06:00:17.000Z",
         "category": "markets"
       }
     ],
     "crypto": [
       {
-        "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
-        "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "2026-12-14T08:13:59.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
-        "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
+        "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
+        "url": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
         "source": "CoinDesk",
-        "publishedAt": "2026-12-14T07:54:15.000Z",
+        "publishedAt": "2026-12-15T07:53:16.000Z",
         "category": "crypto"
       },
       {
-        "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-        "url": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+        "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "2026-12-14T07:36:02.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
-        "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-14T06:29:54.000Z",
+        "publishedAt": "2026-12-15T07:49:13.000Z",
         "category": "crypto"
       },
       {
         "title": "Here’s what happened in crypto today",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "2026-12-14T05:54:37.000Z",
+        "publishedAt": "2026-12-15T05:43:28.000Z",
         "category": "crypto"
       },
       {
-        "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
-        "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-14T05:16:13.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-        "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+        "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "2026-12-14T02:25:13.000Z",
+        "publishedAt": "2026-12-15T05:38:11.000Z",
         "category": "crypto"
       },
       {
-        "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-        "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+        "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-15T04:42:43.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+        "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "2026-12-14T00:02:43.000Z",
+        "publishedAt": "2026-12-14T23:39:02.000Z",
         "category": "crypto"
       },
       {
-        "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-        "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+        "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "2026-12-13T23:16:27.000Z",
+        "publishedAt": "2026-12-14T22:29:25.000Z",
         "category": "crypto"
       },
       {
-        "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
-        "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-13T19:30:00.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-        "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-13T17:56:09.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-        "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-13T17:32:11.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-        "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-13T15:31:17.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-        "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-13T15:29:42.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-        "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "US regulator kicks off stablecoin licensing under new federal rules",
+        "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
-        "publishedAt": "2026-12-13T12:15:00.000Z",
+        "publishedAt": "2026-12-14T21:51:41.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+        "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2026-12-14T21:27:06.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+        "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2026-12-14T20:08:57.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
+        "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2026-12-14T18:18:19.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+        "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-14T18:00:00.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+        "url": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2026-12-14T17:27:42.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
+        "url": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-14T16:45:07.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "In the age of AI, cryptography cannot stand still",
+        "url": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-14T16:33:08.000Z",
         "category": "crypto"
       }
     ]
   },
   "trends": [
     {
-      "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
-      "url": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2026-12-14T09:18:49.000Z"
+      "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+      "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-15T09:34:00.000Z"
     },
     {
-      "title": "Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
-      "url": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2026-12-14T09:10:31.000Z"
-    },
-    {
-      "title": "Oracle to report; G20 summit to begin - what’s moving markets",
-      "url": "https://www.investing.com/news/economy-news/oracle-to-report-g20-summit-to-begin--whats-moving-markets-5084685",
+      "title": "UK job market softens ahead of BoE decision, data worries resurface",
+      "url": "https://www.investing.com/news/economy-news/uk-pay-growth-at-34-in-three-months-to-end-october-5086583",
       "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-14T09:07:16.000Z"
+      "publishedAt": "2026-12-15T09:18:32.000Z"
     },
     {
-      "title": "Japan passes two-year food tax cut in win for PM Takaichi",
-      "url": "https://www.investing.com/news/economy-news/japan-upper-house-passes-bill-for-temporary-sales-tax-cut-on-food-items-5084307",
+      "title": "Brussels' Latest Startup Lobby Wants One European Market",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/brussels-latest-startup-lobby-wants-one-european-market-video",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-15T09:14:12.000Z"
+    },
+    {
+      "title": "Senegal’s President Passes Budget by Decree",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/senegal-s-president-passes-budget-by-decree-video",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-15T09:13:33.000Z"
+    },
+    {
+      "title": "Dubai’s DP World Considers Selling London Gateway Stake to Fund Expansion",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/dubai-s-dp-world-considers-selling-london-gateway-stake-to-fund-expansion",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-15T09:02:52.000Z"
+    },
+    {
+      "title": "Oracle cloud sales jump; PPI ahead; Bitcoin drops - what’s moving markets",
+      "url": "https://www.investing.com/news/economy-news/oracle-cloud-sales-jump-ppi-ahead-bitcoin-drops--whats-moving-markets-5086781",
       "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-14T09:00:25.000Z"
+      "publishedAt": "2026-12-15T09:02:00.000Z"
     },
     {
-      "title": "Lina Khan on the Right Way to Regulate AI",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/lina-khan-on-the-right-way-to-regulate-ai",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-14T09:00:09.000Z"
+      "title": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
+      "url": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-15T08:51:00.000Z"
     },
     {
-      "title": "Odd Lots: Lina Khan on the Right Way to Regulate AI (Podcast)",
-      "url": "https://www.bloomberg.com/news/audio/2026-12-14/odd-lots-lina-khan-on-the-right-way-to-regulate-ai-podcast",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-14T09:00:00.000Z"
-    },
-    {
-      "title": "Japan’s Takaichi pushes through controversial food tax cut",
-      "url": "https://www.ft.com/content/f7bce820-9e60-411b-8f6e-0ca9701b7d8d?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2026-12-14T08:59:00.000Z"
-    },
-    {
-      "title": "Nissan CEO Debuts Revamped Skyline as Automaker Seeks Turnaround",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/nissan-ceo-bets-on-revamped-skyline-to-drive-turnaround-video",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-14T08:52:41.000Z"
-    },
-    {
-      "title": "Stocks on Lookout for Capitulation Event: Market Analysis",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/stocks-on-lookout-for-capitulation-event-3-minutes-mliv-video",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-14T08:48:07.000Z"
-    },
-    {
-      "title": "BP Sells North Sea Business to Serica for $3.6 Billion",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/bp-sells-north-sea-business-to-serica-for-3-6-billion-video",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-14T08:42:34.000Z"
-    },
-    {
-      "title": "European shares open higher on strength in banks, autos; Puma falls",
-      "url": "https://www.investing.com/news/economy-news/european-shares-open-higher-on-strength-in-banksautos-puma-falls-5084622",
+      "title": "Analysis-Berlin’s economic reform drive stalls as pressure from far right rises",
+      "url": "https://www.investing.com/news/economy-news/analysisberlins-economic-reform-drive-stalls-as-pressure-from-far-right-rises-5086459",
       "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-14T08:36:22.000Z"
+      "publishedAt": "2026-12-15T08:42:19.000Z"
     },
     {
-      "title": "Markets Expect ECB Hike Thursday as Europe's Inflation Climbs",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/markets-expect-ecb-hike-as-europe-s-inflation-climbs-video",
+      "title": "SVB Energy's Vakhshouri on Oil Supply and Price Outlook",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/svb-energy-s-vakhshouri-on-oil-supply-and-price-outlook-video",
       "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-14T08:35:49.000Z"
+      "publishedAt": "2026-12-15T08:38:13.000Z"
     },
     {
-      "title": "Hungarian Parliament Set to Pass 2027 Budget in Vote on Monday",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/hungarian-parliament-set-to-pass-2027-budget-in-vote-on-monday",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-14T08:24:45.000Z"
-    },
-    {
-      "title": "Saffron: New UAE Index to Help Capital Inflows",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/saffron-new-uae-index-to-help-capital-inflows-video",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-14T08:18:28.000Z"
-    },
-    {
-      "title": "Energy Aspects Says Oil Market 'Precariously Balanced'",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/energy-aspects-says-oil-market-precariously-balanbced-video",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-14T08:13:49.000Z"
-    },
-    {
-      "title": "Five Questions With Skyroot CEO Pawan Chandana",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/five-questions-with-skyroot-ceo-pawan-chandana-video",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-14T08:10:24.000Z"
-    },
-    {
-      "title": "India Secures Canada Trade Pact, Hopes Fade for US Deal at G20",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/insight-with-haslinda-amin-12-14-2026-video",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-14T08:08:44.000Z"
-    },
-    {
-      "title": "Nissan Debuts Revamped Skyline as Automaker Seeks Turnaround",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/nissan-debuts-revamped-skyline-as-automaker-seeks-turnaround",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2026-12-14T08:00:00.000Z"
-    },
-    {
-      "title": "BoE preview: Economists expect a December hike but split on 2027 path",
-      "url": "https://www.investing.com/news/economy-news/boe-preview-economists-expect-a-december-hike-but-split-on-2027-path-5084545",
+      "title": "Thailand projects spending of $115 billion for 2028 fiscal year",
+      "url": "https://www.investing.com/news/economy-news/thailand-projects-spending-of-115-billion-for-2028-fiscal-year-5086680",
       "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-14T07:55:24.000Z"
+      "publishedAt": "2026-12-15T08:30:39.000Z"
     },
     {
-      "title": "Factbox-India’s trade push: major deals sealed under Modi",
-      "url": "https://www.investing.com/news/economy-news/factboxindias-trade-push-major-deals-sealed-under-modi-5084544",
+      "title": "India Top Court Seeks Air India Crash Report in Sealed Cover",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-s-top-court-seeks-air-india-crash-report-in-sealed-cover",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-15T08:27:30.000Z"
+    },
+    {
+      "title": "Retail Favorites Have Further to Fall: Market Analysis",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/retail-favorites-have-further-to-fall-3-minutes-mliv-video",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-15T08:27:22.000Z"
+    },
+    {
+      "title": "IPO Backlog Builds in Europe After Bleak Year for New Listings",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/ipo-backlog-builds-in-europe-after-bleak-year-for-new-listings",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-15T08:17:59.000Z"
+    },
+    {
+      "title": "Trump Focuses G20 on China After Trade Deals With India, Vietnam",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/insight-with-haslinda-amin-12-15-2026-video",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-15T08:08:43.000Z"
+    },
+    {
+      "title": "UniCredit Upgraded by S&P as Commerzbank to Lower Italy Exposure",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/unicredit-upgraded-by-s-p-as-commerzbank-to-lower-italy-exposure",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-15T08:04:45.000Z"
+    },
+    {
+      "title": "Bank of Korea sees lingering inflation risks despite split on rate hike pace, minutes show",
+      "url": "https://www.investing.com/news/economy-news/bank-of-korea-sees-lingering-inflation-risks-despite-split-on-rate-hike-pace-minutes-show-5086651",
       "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-14T07:54:53.000Z"
+      "publishedAt": "2026-12-15T08:00:37.000Z"
+    },
+    {
+      "title": "Foreigners are bringing Japan’s bonds in from the cold",
+      "url": "https://www.investing.com/news/economy-news/analysisforeigners-are-bringing-japans-bonds-in-from-the-cold-5086521",
+      "source": "Investing.com – Economy",
+      "publishedAt": "2026-12-15T07:48:22.000Z"
+    },
+    {
+      "title": "UK Pound Faces Test as Slowing Wage Growth Complicates BOE Rate Outlook",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/uk-pound-faces-test-as-slowing-wage-growth-complicates-boe-rate-outlook",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-15T07:44:37.000Z"
+    },
+    {
+      "title": "Japan seeks nearly $100 billion in new funds for defence buildup",
+      "url": "https://www.investing.com/news/economy-news/japan-eyes-funding-of-nearly-100-billion-for-fiveyear-defence-buildup-5086579",
+      "source": "Investing.com – Economy",
+      "publishedAt": "2026-12-15T07:42:36.000Z"
+    },
+    {
+      "title": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/qatar-appears-to-resume-nearly-all-operable-lng-production-units",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2026-12-15T07:38:57.000Z"
     }
   ]
 }
