@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T14:39:21.554Z",
+  "lastUpdated": "2027-01-01T21:36:45.244Z",
   "ai": {
     "developers": [
       {
@@ -159,13 +159,6 @@
         "category": "everyone"
       },
       {
-        "title": "A guide to Congress’ big plans for Big Tech",
-        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-        "source": "The Verge – AI",
-        "publishedAt": "2026-12-29T13:00:00.000Z",
-        "category": "everyone"
-      },
-      {
         "title": "AI is giving people an extreme case of future shock",
         "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
         "source": "MIT Technology Review",
@@ -213,9 +206,23 @@
         "source": "OpenAI Blog",
         "publishedAt": "2026-12-18T08:00:00.000Z",
         "category": "everyone"
+      },
+      {
+        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+        "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+        "source": "Google AI Blog",
+        "publishedAt": "2026-12-17T17:00:00.000Z",
+        "category": "everyone"
       }
     ],
     "advancements": [
+      {
+        "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "source": "The Verge – AI",
+        "publishedAt": "2027-01-01T16:56:47.000Z",
+        "category": "advancements"
+      },
       {
         "title": "60 of our biggest announcements in 2026",
         "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -313,23 +320,37 @@
         "source": "OpenAI Blog",
         "publishedAt": "2026-12-18T11:30:00.000Z",
         "category": "advancements"
-      },
-      {
-        "title": "Introducing GPT-Live-1.2 with full-duplex video",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2",
-        "source": "OpenAI Blog",
-        "publishedAt": "2026-12-18T08:00:00.000Z",
-        "category": "advancements"
       }
     ]
   },
   "finance": {
     "markets": [
       {
-        "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
-        "url": "https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html",
+        "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+        "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
         "source": "CNBC",
-        "publishedAt": "2027-01-01T14:21:05.000Z",
+        "publishedAt": "2027-01-01T21:01:48.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+        "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+        "source": "CNBC",
+        "publishedAt": "2027-01-01T17:29:19.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "source": "CNBC",
+        "publishedAt": "2027-01-01T17:22:10.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
+        "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2027-01-01T15:14:25.000Z",
         "category": "markets"
       },
       {
@@ -375,13 +396,6 @@
         "category": "markets"
       },
       {
-        "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-        "source": "CNBC",
-        "publishedAt": "2027-01-01T11:00:01.000Z",
-        "category": "markets"
-      },
-      {
         "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
         "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
         "source": "CNBC",
@@ -415,23 +429,37 @@
         "source": "CNBC",
         "publishedAt": "2027-01-01T08:05:30.000Z",
         "category": "markets"
-      },
-      {
-        "title": "Why it's getting easier to end your subscriptions",
-        "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "publishedAt": "2027-01-01T06:41:47.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Can Nvidia regain investor confidence and reclaim its record valuation in 2027?",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-nvidia-regain-investor-confidence-and-reclaim-its-record-valuation-in-2027/slideshow/137218824.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T06:28:37.000Z",
-        "category": "markets"
       }
     ],
     "crypto": [
+      {
+        "title": "Where crypto’s biggest predictions went wrong in 2026",
+        "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2027-01-01T17:13:39.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+        "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2027-01-01T16:14:13.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+        "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+        "source": "CoinDesk",
+        "publishedAt": "2027-01-01T16:13:16.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "10 outrageous forecasts for 2027",
+        "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+        "source": "CoinDesk",
+        "publishedAt": "2027-01-01T15:46:53.000Z",
+        "category": "crypto"
+      },
       {
         "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
         "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -508,38 +536,100 @@
         "source": "CoinTelegraph",
         "publishedAt": "2026-12-31T12:40:29.000Z",
         "category": "crypto"
-      },
-      {
-        "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-        "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "2026-12-31T12:30:00.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-        "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "2026-12-31T10:25:50.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-        "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "2026-12-31T08:38:29.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
-        "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-31T07:29:15.000Z",
-        "category": "crypto"
       }
     ]
   },
   "trends": [
+    {
+      "title": "Odd Lots: The Story of the Year That Was Overblown",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-01T20:30:26.000Z"
+    },
+    {
+      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-01T20:30:00.000Z"
+    },
+    {
+      "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+      "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "publishedAt": "2027-01-01T18:47:19.000Z"
+    },
+    {
+      "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+      "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "publishedAt": "2027-01-01T18:31:22.000Z"
+    },
+    {
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-01T18:04:00.000Z"
+    },
+    {
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-01T18:00:00.000Z"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-01T17:45:00.000Z"
+    },
+    {
+      "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-01T17:22:00.000Z"
+    },
+    {
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-01T17:15:00.000Z"
+    },
+    {
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-01T17:00:00.000Z"
+    },
+    {
+      "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-01T16:01:00.000Z"
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-01T16:00:00.000Z"
+    },
+    {
+      "title": "Hakeem Jeffries calls for pause of advanced AI models",
+      "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "publishedAt": "2027-01-01T15:45:08.000Z"
+    },
+    {
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-01T15:45:00.000Z"
+    },
+    {
+      "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-01T15:16:47.000Z"
+    },
     {
       "title": "Trump, Cuba and a recipe for global conflict",
       "url": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
@@ -559,106 +649,16 @@
       "publishedAt": "2027-01-01T13:44:10.000Z"
     },
     {
-      "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
-      "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2027-01-01T13:15:00.000Z"
-    },
-    {
-      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2027-01-01T12:16:00.000Z"
-    },
-    {
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2027-01-01T12:15:00.000Z"
+      "title": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’",
+      "url": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "publishedAt": "2027-01-01T12:30:09.000Z"
     },
     {
       "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
       "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
       "source": "Bloomberg Markets",
       "publishedAt": "2027-01-01T12:04:56.000Z"
-    },
-    {
-      "title": "Binance Wallet suspends crypto relay services after security incident",
-      "url": "https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2027-01-01T12:00:54.000Z"
-    },
-    {
-      "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
-      "url": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2027-01-01T11:32:47.000Z"
-    },
-    {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2027-01-01T11:30:00.000Z"
-    },
-    {
-      "title": "AI giants must rapidly report safety breaches under US states’ new laws",
-      "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-01T11:17:08.000Z"
-    },
-    {
-      "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
-      "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-01T11:00:09.000Z"
-    },
-    {
-      "title": "Indonesia Launches New Export System to Boost Trade Oversight",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2027-01-01T10:06:54.000Z"
-    },
-    {
-      "title": "US raises tariff on Canadian autos, intensifying trade war",
-      "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2027-01-01T09:48:36.000Z"
-    },
-    {
-      "title": "The Odd Lots 2026 AMA Episode",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2027-01-01T09:00:17.000Z"
-    },
-    {
-      "title": "China vows countermeasures over U.S. car ban",
-      "url": "https://www.investing.com/news/economy-news/china-vows-countermeasures-over-us-car-ban-5109641",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2027-01-01T08:18:42.000Z"
-    },
-    {
-      "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2027-01-01T06:15:00.000Z"
-    },
-    {
-      "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
-      "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-01T05:00:19.000Z"
-    },
-    {
-      "title": "Did we misread the youth mental health crisis?",
-      "url": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-01T05:00:19.000Z"
-    },
-    {
-      "title": "Kering chief’s comments could breach code of ethics, experts say",
-      "url": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-01T05:00:19.000Z"
     }
   ]
 }
