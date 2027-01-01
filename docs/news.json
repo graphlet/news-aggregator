@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T05:47:14.112Z",
+  "lastUpdated": "2027-01-01T14:39:21.554Z",
   "ai": {
     "developers": [
       {
@@ -14,13 +14,6 @@
         "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
         "source": "The Verge – AI",
         "publishedAt": "2026-12-29T13:00:00.000Z",
-        "category": "developers"
-      },
-      {
-        "title": "Anthropic removes Claude feature that silently scanned your devices",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-        "source": "The Verge – AI",
-        "publishedAt": "2026-12-29T11:11:29.000Z",
         "category": "developers"
       },
       {
@@ -106,9 +99,23 @@
         "source": "OpenAI Blog",
         "publishedAt": "2026-12-04T00:00:00.000Z",
         "category": "developers"
+      },
+      {
+        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "url": "https://openai.com/business/customer-stories/intuit",
+        "source": "OpenAI Blog",
+        "publishedAt": "2026-12-03T14:00:00.000Z",
+        "category": "developers"
       }
     ],
     "everyone": [
+      {
+        "title": "Meet the new tech laws of 2027",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "source": "The Verge – AI",
+        "publishedAt": "2027-01-01T13:00:00.000Z",
+        "category": "everyone"
+      },
       {
         "title": "2026’s biggest power play",
         "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
@@ -205,13 +212,6 @@
         "url": "https://openai.com/index/how-we-built-intelligent-ui",
         "source": "OpenAI Blog",
         "publishedAt": "2026-12-18T08:00:00.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-        "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-        "source": "Google AI Blog",
-        "publishedAt": "2026-12-17T17:00:00.000Z",
         "category": "everyone"
       }
     ],
@@ -326,112 +326,140 @@
   "finance": {
     "markets": [
       {
-        "title": "Stocks to buy: Top recommendations by brokerages to light up your portfolio in 2027",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-top-recommendations-by-brokerages-to-light-up-your-portfolio-in-2027/slideshow/137216394.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T05:08:56.000Z",
+        "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+        "url": "https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html",
+        "source": "CNBC",
+        "publishedAt": "2027-01-01T14:21:05.000Z",
         "category": "markets"
       },
       {
-        "title": "Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top technical picks for new year",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-pl-capital-selects-sona-blw-kei-industries-3-others-as-its-top-technical-picks-for-new-year/slideshow/137216183.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T04:55:51.000Z",
+        "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+        "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+        "source": "CNBC",
+        "publishedAt": "2027-01-01T14:12:09.000Z",
         "category": "markets"
       },
       {
-        "title": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
-        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms",
+        "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
+        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
         "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T04:40:38.000Z",
+        "publishedAt": "2027-01-01T13:44:33.000Z",
         "category": "markets"
       },
       {
-        "title": "India bonds extend losses into 2027, track US Treasury yields, debt auction",
-        "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms",
+        "title": "How Nifty, Sensex and 12 other major global indices performed in 2026",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms",
         "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T04:39:46.000Z",
+        "publishedAt": "2027-01-01T13:29:12.000Z",
         "category": "markets"
       },
       {
-        "title": "Bajaj Auto among 9 stocks showing White Marubozu Pattern. Do you own any?",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/bajaj-auto-among-9-stocks-showing-white-marubozu-pattern-do-you-own-any/slideshow/137215732.cms",
+        "title": "US Treasury selloff drags India bonds to 2-month low",
+        "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms",
         "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T04:29:36.000Z",
+        "publishedAt": "2027-01-01T12:27:41.000Z",
         "category": "markets"
       },
       {
-        "title": "Black Box among 3 stocks showing RSI Trending Up. Do you own any?",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/black-box-among-3-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/137215503.cms",
+        "title": "Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-5-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137224171.cms",
         "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T04:11:42.000Z",
+        "publishedAt": "2027-01-01T12:03:17.000Z",
         "category": "markets"
       },
       {
-        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
+        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2027-01-01T11:05:46.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "source": "CNBC",
+        "publishedAt": "2027-01-01T11:00:01.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+        "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+        "source": "CNBC",
+        "publishedAt": "2027-01-01T10:53:21.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Energy bills rise for millions as price cap jumps by 26%",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "publishedAt": "2027-01-01T04:10:27.000Z",
+        "publishedAt": "2027-01-01T10:43:50.000Z",
         "category": "markets"
       },
       {
-        "title": "Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T04:00:32.000Z",
+        "title": "Energy bills are soaring - here are four things you can do",
+        "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publishedAt": "2027-01-01T09:15:44.000Z",
         "category": "markets"
       },
       {
-        "title": "Markets are closed in Asia, set to reopen next week for new year",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/markets-are-closed-in-asia-set-to-reopen-next-week-for-new-year/articleshow/137214959.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T03:33:31.000Z",
+        "title": "It's now easier to end a subscription - here's how to do it",
+        "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publishedAt": "2027-01-01T08:59:50.000Z",
         "category": "markets"
       },
       {
-        "title": "Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence",
-        "url": "https://economictimes.indiatimes.com/markets/forex/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence/articleshow/137214900.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T03:32:38.000Z",
+        "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+        "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+        "source": "CNBC",
+        "publishedAt": "2027-01-01T08:05:30.000Z",
         "category": "markets"
       },
       {
-        "title": "Oil, US yield surge to weigh on India bonds at 2027 start",
-        "url": "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T03:31:59.000Z",
+        "title": "Why it's getting easier to end your subscriptions",
+        "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publishedAt": "2027-01-01T06:41:47.000Z",
         "category": "markets"
       },
       {
-        "title": "Patanjali Foods among 3 stocks that closed above VWAP",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-3-stocks-that-closed-above-vwap/slideshow/137214810.cms",
+        "title": "Can Nvidia regain investor confidence and reclaim its record valuation in 2027?",
+        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-nvidia-regain-investor-confidence-and-reclaim-its-record-valuation-in-2027/slideshow/137218824.cms",
         "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T03:16:57.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137214576.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T02:53:35.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Stock Market Live Updates: Sensex falls over 50 pts, Nifty below 25,300; realty, media stocks slip",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T01:57:46.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "SpiceJet delays overdue June-quarter results amid funding crisis",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T01:52:32.000Z",
+        "publishedAt": "2027-01-01T06:28:37.000Z",
         "category": "markets"
       }
     ],
     "crypto": [
+      {
+        "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+        "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2027-01-01T13:33:03.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2027-01-01T13:31:03.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+        "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2027-01-01T12:20:41.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+        "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2027-01-01T11:43:13.000Z",
+        "category": "crypto"
+      },
       {
         "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
         "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -475,13 +503,6 @@
         "category": "crypto"
       },
       {
-        "title": "Here’s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "2026-12-31T14:10:18.000Z",
-        "category": "crypto"
-      },
-      {
         "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
         "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
@@ -493,13 +514,6 @@
         "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "CoinTelegraph",
         "publishedAt": "2026-12-31T12:30:00.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-        "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-31T12:27:24.000Z",
         "category": "crypto"
       },
       {
@@ -522,27 +536,115 @@
         "source": "CoinDesk",
         "publishedAt": "2026-12-31T07:29:15.000Z",
         "category": "crypto"
-      },
-      {
-        "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-        "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "CoinTelegraph",
-        "publishedAt": "2026-12-31T05:09:07.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-        "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-31T04:39:51.000Z",
-        "category": "crypto"
       }
     ]
   },
   "trends": [
     {
-      "title": "This is the year to celebrate our humanity",
-      "url": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
+      "title": "Trump, Cuba and a recipe for global conflict",
+      "url": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "publishedAt": "2027-01-01T14:19:19.000Z"
+    },
+    {
+      "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-01T14:00:17.000Z"
+    },
+    {
+      "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-01T13:44:10.000Z"
+    },
+    {
+      "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
+      "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-01T13:15:00.000Z"
+    },
+    {
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-01T12:16:00.000Z"
+    },
+    {
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-01T12:15:00.000Z"
+    },
+    {
+      "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-01T12:04:56.000Z"
+    },
+    {
+      "title": "Binance Wallet suspends crypto relay services after security incident",
+      "url": "https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
+      "source": "Investing.com – Economy",
+      "publishedAt": "2027-01-01T12:00:54.000Z"
+    },
+    {
+      "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-01T11:32:47.000Z"
+    },
+    {
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-01T11:30:00.000Z"
+    },
+    {
+      "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+      "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "publishedAt": "2027-01-01T11:17:08.000Z"
+    },
+    {
+      "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+      "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "publishedAt": "2027-01-01T11:00:09.000Z"
+    },
+    {
+      "title": "Indonesia Launches New Export System to Boost Trade Oversight",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-01T10:06:54.000Z"
+    },
+    {
+      "title": "US raises tariff on Canadian autos, intensifying trade war",
+      "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
+      "source": "Investing.com – Economy",
+      "publishedAt": "2027-01-01T09:48:36.000Z"
+    },
+    {
+      "title": "The Odd Lots 2026 AMA Episode",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-01T09:00:17.000Z"
+    },
+    {
+      "title": "China vows countermeasures over U.S. car ban",
+      "url": "https://www.investing.com/news/economy-news/china-vows-countermeasures-over-us-car-ban-5109641",
+      "source": "Investing.com – Economy",
+      "publishedAt": "2027-01-01T08:18:42.000Z"
+    },
+    {
+      "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-01T06:15:00.000Z"
+    },
+    {
+      "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+      "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
       "source": "Financial Times",
       "publishedAt": "2027-01-01T05:00:19.000Z"
     },
@@ -557,108 +659,6 @@
       "url": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
       "source": "Financial Times",
       "publishedAt": "2027-01-01T05:00:19.000Z"
-    },
-    {
-      "title": "Gucci puts a posh spin on the ‘prawn sandwich’ crisis",
-      "url": "https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-01T05:00:19.000Z"
-    },
-    {
-      "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
-      "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-01T05:00:19.000Z"
-    },
-    {
-      "title": "The world in business for 2027",
-      "url": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-01T05:00:09.000Z"
-    },
-    {
-      "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
-      "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-01T05:00:09.000Z"
-    },
-    {
-      "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2027-01-01T04:35:14.000Z"
-    },
-    {
-      "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-01T03:19:36.000Z"
-    },
-    {
-      "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2027-01-01T03:11:59.000Z"
-    },
-    {
-      "title": "Trump says ‘nothing imminent’ on Iran",
-      "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-01T02:55:23.000Z"
-    },
-    {
-      "title": "New Trump consumer watchdog chief rescinds plan to cut agency staff, email says",
-      "url": "https://www.investing.com/news/economy-news/new-trump-consumer-watchdog-rescinds-plan-to-slash-agency-workforce-email-says-5109068",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2027-01-01T02:48:24.000Z"
-    },
-    {
-      "title": "US raises tariff on Canadian autos, intensifying trade war",
-      "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2027-01-01T02:30:23.000Z"
-    },
-    {
-      "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
-      "source": "Bloomberg Markets",
-      "publishedAt": "2027-01-01T01:23:40.000Z"
-    },
-    {
-      "title": "US stocks stumble to end 2026, down for fourth straight day",
-      "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2027-01-01T00:48:24.000Z"
-    },
-    {
-      "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
-      "url": "https://www.investing.com/news/economy-news/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital-5109580",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2027-01-01T00:06:22.000Z"
-    },
-    {
-      "title": "Norfolk Southern reaches $165 million settlements tied to 2023 Ohio train derailment",
-      "url": "https://www.investing.com/news/economy-news/norfolk-southern-reaches-165-million-settlements-tied-to-2023-ohio-train-derailment-5109565",
-      "source": "Investing.com – Economy",
-      "publishedAt": "2026-12-31T23:54:15.000Z"
-    },
-    {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-31T23:45:00.000Z"
-    },
-    {
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-31T23:31:00.000Z"
-    },
-    {
-      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-31T23:15:00.000Z"
     }
   ]
 }
