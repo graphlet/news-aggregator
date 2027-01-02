@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T05:13:19.664Z",
+  "lastUpdated": "2027-01-02T13:12:14.344Z",
   "ai": {
     "developers": [
       {
@@ -7,13 +7,6 @@
         "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
         "source": "The Verge – AI",
         "publishedAt": "2026-12-30T14:28:47.000Z",
-        "category": "developers"
-      },
-      {
-        "title": "Claude’s office suite is a logical step toward workplace slopification",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-        "source": "The Verge – AI",
-        "publishedAt": "2026-12-29T13:00:00.000Z",
         "category": "developers"
       },
       {
@@ -106,9 +99,23 @@
         "source": "OpenAI Blog",
         "publishedAt": "2026-12-03T14:00:00.000Z",
         "category": "developers"
+      },
+      {
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "source": "OpenAI Blog",
+        "publishedAt": "2026-12-02T01:05:00.000Z",
+        "category": "developers"
       }
     ],
     "everyone": [
+      {
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "source": "The Verge – AI",
+        "publishedAt": "2027-01-01T21:08:31.000Z",
+        "category": "everyone"
+      },
       {
         "title": "Meet the new tech laws of 2027",
         "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
@@ -205,13 +212,6 @@
         "url": "https://openai.com/index/how-we-built-intelligent-ui",
         "source": "OpenAI Blog",
         "publishedAt": "2026-12-18T08:00:00.000Z",
-        "category": "everyone"
-      },
-      {
-        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-        "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-        "source": "Google AI Blog",
-        "publishedAt": "2026-12-17T17:00:00.000Z",
         "category": "everyone"
       }
     ],
@@ -326,17 +326,101 @@
   "finance": {
     "markets": [
       {
-        "title": "Energy Markets in 2026: Geopolitical Shocks, Supply Disruptions and the Outlook for 2027",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/energy-markets-in-2026-geopolitical-shocks-supply-disruptions-and-the-outlook-for-2027/articleshow/137239384.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-02T04:46:23.000Z",
+        "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+        "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+        "source": "CNBC",
+        "publishedAt": "2027-01-02T13:09:40.000Z",
         "category": "markets"
       },
       {
-        "title": "Trump says the U.S. has launched airstrikes against Iran",
-        "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+        "title": "Middle East conflict could tip world closer to recession, economist warns",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publishedAt": "2027-01-02T10:51:56.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+        "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
         "source": "CNBC",
-        "publishedAt": "2027-01-02T01:47:44.000Z",
+        "publishedAt": "2027-01-02T10:42:00.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+        "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+        "source": "CNBC",
+        "publishedAt": "2027-01-02T10:28:23.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Concurrent Gainers: 9 stocks that gain for 5 days in a row",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-that-gain-for-5-days-in-a-row/slideshow/137244292.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2027-01-02T09:04:22.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Beyond the Nifty: 10 numbers that tell India's stock market story",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-nifty-10-numbers-that-tell-indias-stock-market-story/slideshow/137242451.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2027-01-02T07:17:52.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Groww, MCX and Lenskart among 7 midcap stocks to gain over 60% in 2026. Check details",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/groww-mcx-and-lenskart-among-7-midcap-stocks-to-gain-over-60-in-2026-check-details/slideshow/137241873.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2027-01-02T06:58:57.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "BSE, Groww poised to benefit from stronger volumes, MTF expansion and retail participation: Siddhartha Khemka",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-groww-poised-to-benefit-from-stronger-volumes-mtf-expansion-and-retail-participation-siddhartha-khemka/articleshow/137241329.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2027-01-02T06:41:51.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+        "url": "https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2027-01-02T06:30:06.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "7 biggest IT stock losers of 2026: Are Infosys, LTM and others ripe for a turnaround? Check target prices",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/7-biggest-it-stock-losers-of-2026-are-infosys-ltm-and-others-ripe-for-a-turnaround-check-target-prices/slideshow/137241236.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2027-01-02T06:21:20.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Weekly Winners! These 6 Nifty 500 stocks deliver double-digit gains; do you own any?",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-6-nifty-500-stocks-deliver-double-digit-gains-do-you-own-any/slideshow/137240072.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2027-01-02T05:22:46.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Domain experts: How industry experience can help you land your dream AI job",
+        "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+        "source": "CNBC",
+        "publishedAt": "2027-01-02T05:01:01.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "IT stocks to buy in 2027: Nomura’s top stock picks with up to 67% upside potential",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-to-buy-in-2027-nomuras-top-stock-picks-with-up-to-67-upside-potential/slideshow/137239838.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2027-01-02T04:56:12.000Z",
+        "category": "markets"
+      },
+      {
+        "title": "Energy Markets in 2026: Geopolitical shocks, supply disruptions and the outlook for 2027",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/energy-markets-in-2026-geopolitical-shocks-supply-disruptions-and-the-outlook-for-2027/articleshow/137239384.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2027-01-02T04:46:23.000Z",
         "category": "markets"
       },
       {
@@ -345,93 +429,30 @@
         "source": "CNBC",
         "publishedAt": "2027-01-02T00:01:54.000Z",
         "category": "markets"
-      },
-      {
-        "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
-        "url": "https://www.cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html",
-        "source": "CNBC",
-        "publishedAt": "2027-01-01T23:13:07.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-        "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
-        "source": "CNBC",
-        "publishedAt": "2027-01-01T17:29:19.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-        "source": "CNBC",
-        "publishedAt": "2027-01-01T17:22:10.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
-        "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T15:14:25.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
-        "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
-        "source": "CNBC",
-        "publishedAt": "2027-01-01T14:12:09.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T13:44:33.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "How Nifty, Sensex and 12 other major global indices performed in 2026",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T13:29:12.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "US Treasury selloff drags India bonds to 2-month low",
-        "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T12:27:41.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-5-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137224171.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T12:03:17.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
-        "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms",
-        "source": "Economic Times – Markets",
-        "publishedAt": "2027-01-01T11:05:46.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
-        "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
-        "source": "CNBC",
-        "publishedAt": "2027-01-01T10:53:21.000Z",
-        "category": "markets"
-      },
-      {
-        "title": "Energy bills rise for millions as price cap jumps by 26%",
-        "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "publishedAt": "2027-01-01T10:43:50.000Z",
-        "category": "markets"
       }
     ],
     "crypto": [
+      {
+        "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+        "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2027-01-02T08:51:00.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "Binance Wallet suspends crypto relay services after security incident",
+        "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/binance-wallet-suspends-crypto-relay-services-after-security-incident/articleshow/137242652.cms",
+        "source": "Economic Times – Markets",
+        "publishedAt": "2027-01-02T07:53:38.000Z",
+        "category": "crypto"
+      },
+      {
+        "title": "China proposes AI law requiring companies to keep systems under control",
+        "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "CoinTelegraph",
+        "publishedAt": "2027-01-02T07:31:00.000Z",
+        "category": "crypto"
+      },
       {
         "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
         "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
@@ -515,150 +536,129 @@
         "source": "CoinTelegraph",
         "publishedAt": "2026-12-31T16:59:29.000Z",
         "category": "crypto"
-      },
-      {
-        "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-        "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-31T16:02:46.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
-        "url": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-31T16:02:11.000Z",
-        "category": "crypto"
-      },
-      {
-        "title": "Crypto's center of gravity moves to New York",
-        "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-31T15:00:00.000Z",
-        "category": "crypto"
       }
     ]
   },
   "trends": [
     {
-      "title": "Trump pins legacy on revival of Iran war",
-      "url": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-02T04:08:13.000Z"
-    },
-    {
-      "title": "Congress vs Trump",
-      "url": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-02T03:53:24.000Z"
-    },
-    {
-      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "title": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
+      "url": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2027-01-02T02:26:00.000Z"
+      "publishedAt": "2027-01-02T13:00:00.000Z"
     },
     {
-      "title": "US and Israel Reignite Iran Conflict",
-      "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
+      "title": "US Drops ‘Mother of All Bombs’ as Iran War Escalates",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-drops-mother-of-all-bombs-as-iran-war-escalates-video",
       "source": "Bloomberg Markets",
-      "publishedAt": "2027-01-02T02:18:57.000Z"
+      "publishedAt": "2027-01-02T12:51:50.000Z"
     },
     {
-      "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
-      "url": "https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729",
+      "title": "Iran War Escalation Clouds Prospects for Diplomacy",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/iran-war-escalation-clouds-prospects-for-diplomacy-video",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-02T12:49:27.000Z"
+    },
+    {
+      "title": "Trump’s Iran strikes deepen rift with western allies",
+      "url": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "publishedAt": "2027-01-02T12:15:03.000Z"
+    },
+    {
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-02T12:15:00.000Z"
+    },
+    {
+      "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+      "url": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+      "source": "Financial Times",
+      "publishedAt": "2027-01-02T12:10:25.000Z"
+    },
+    {
+      "title": "Hormuz shipping risks mount as U.S. suspends vessel security support",
+      "url": "https://www.investing.com/news/economy-news/hormuz-shipping-risks-mount-as-us-suspends-vessel-security-support-5109748",
       "source": "Investing.com – Economy",
-      "publishedAt": "2027-01-02T01:18:42.000Z"
+      "publishedAt": "2027-01-02T12:03:34.000Z"
     },
     {
-      "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
-      "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-01T23:14:46.000Z"
-    },
-    {
-      "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-      "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-01T21:57:45.000Z"
-    },
-    {
-      "title": "Odd Lots: The Story of the Year That Was Overblown",
-      "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown",
+      "title": "Iran Strikes Plunge Middle East Into Fresh Turmoil",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/iran-strikes-plunge-middle-east-into-fresh-turmoil-video",
       "source": "Bloomberg Markets",
-      "publishedAt": "2027-01-01T20:30:26.000Z"
+      "publishedAt": "2027-01-02T11:38:37.000Z"
     },
     {
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
       "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2027-01-01T20:30:00.000Z"
+      "publishedAt": "2027-01-02T11:15:00.000Z"
     },
     {
-      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-      "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2027-01-01T18:04:00.000Z"
-    },
-    {
-      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2027-01-01T18:00:00.000Z"
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2027-01-01T17:45:00.000Z"
-    },
-    {
-      "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
-      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2027-01-01T17:22:00.000Z"
-    },
-    {
-      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2027-01-01T17:15:00.000Z"
-    },
-    {
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2027-01-01T17:00:00.000Z"
-    },
-    {
-      "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
-      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2027-01-01T16:01:00.000Z"
-    },
-    {
-      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2027-01-01T16:00:00.000Z"
-    },
-    {
-      "title": "Hakeem Jeffries calls for pause of advanced AI models",
-      "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+      "title": "Attacks severely disrupt Gulf air travel",
+      "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "publishedAt": "2027-01-01T15:45:08.000Z"
+      "publishedAt": "2027-01-02T11:06:48.000Z"
     },
     {
-      "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+      "title": "Modi Calls for Energy Security Measures as Iran War Flares Up",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/modi-calls-for-energy-security-measures-as-iran-war-flares-up",
       "source": "Bloomberg Markets",
-      "publishedAt": "2027-01-01T15:16:47.000Z"
+      "publishedAt": "2027-01-02T10:35:15.000Z"
     },
     {
-      "title": "Trump, Cuba and a recipe for global conflict",
-      "url": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
+      "title": "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/oil-perpetual-futures-soar-on-crypto-platform-after-iran-strikes",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-02T09:28:11.000Z"
+    },
+    {
+      "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
+      "url": "https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729",
+      "source": "Investing.com – Economy",
+      "publishedAt": "2027-01-02T09:18:24.000Z"
+    },
+    {
+      "title": "QatarEnergy Suspends Port Operations After Iranian Threat",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-02T09:06:58.000Z"
+    },
+    {
+      "title": "Hormuz Shipping Halts Again as Attacks on Iran Reignite Risk",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-02T07:44:37.000Z"
+    },
+    {
+      "title": "Trump gambles against battle-hardened Iran",
+      "url": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "publishedAt": "2027-01-01T14:19:19.000Z"
+      "publishedAt": "2027-01-02T06:19:12.000Z"
+    },
+    {
+      "title": "US, Israel Reignite Iran Conflict: What We Know So Far",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-02T05:54:27.000Z"
+    },
+    {
+      "title": "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-02T05:54:12.000Z"
+    },
+    {
+      "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+      "source": "Bloomberg Markets",
+      "publishedAt": "2027-01-02T05:25:12.000Z"
+    },
+    {
+      "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+      "url": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "publishedAt": "2027-01-02T05:00:21.000Z"
     }
   ]
 }
